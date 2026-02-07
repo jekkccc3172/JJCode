@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="EN ">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>📊 Dashboard Overview</h1>
+
+  <!-- KPI -->
+  <div class="cards">
+    <div class="card">User<br><span>120</span></div>
+    <div class="card">Order<br><span>45</span></div>
+    <div class="card">Hello Pim<br><span>3</span></div>
+    <div class="card">Why u so fatty<br><span>98%</span></div>
+  </div>
+
+  <!-- Chart -->
+  <div class="chart-box">
+    <canvas id="myChart"></canvas>
+  </div>
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>ชื่อ</th>
+        <th>สถานะ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>001</td>
+        <td>Machine A</td>
+        <td class="ok">OK</td>
+      </tr>
+      <tr>
+        <td>002</td>
+        <td>Machine B</td>
+        <td class="ng">NG</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
